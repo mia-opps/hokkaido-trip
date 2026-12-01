@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#FFF1A8">
+<title>結婚兩週年 日本北海道大阪十日之旅</title>
+<style>
+:root{--y:#FFF1A8;--b:#BFE0F5;--navy:#1F3A5F;--ink:#2b2f36;--bg:#FFFDF3;--r:16px;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
+.w{max-width:480px;margin:0 auto;padding:0 14px 40px}
+h1{margin:0;font-size:20px;line-height:1.4}h2{font-size:17px;margin:20px 0 8px}
+header{background:var(--y);margin:0 -14px;padding:16px 14px 14px;text-align:center;border-radius:0 0 var(--r) var(--r)}
+header small{display:block;color:#5a5a3a}
+#nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0}
+#nav button{min-height:64px;border:2px solid var(--b);background:var(--b);color:var(--navy);border-radius:var(--r);font:inherit;font-size:13px;font-weight:700;padding:0 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;cursor:pointer}
+#nav button span{font-size:22px;line-height:1.1}
+#nav button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.back{width:100%;min-height:52px;margin-top:24px;border:0;border-radius:var(--r);background:var(--y);color:var(--navy);font:inherit;font-weight:700;cursor:pointer}
+.sec{display:none}.sec.on{display:block}
+.card{background:#fff;border:2px solid var(--b);border-radius:var(--r);padding:12px 14px;margin:10px 0}
+.tag{background:#eee;color:#666;border-radius:8px;font-size:11px;padding:1px 6px;margin-left:6px;font-weight:400}
+.hero{position:relative;border-radius:var(--r);overflow:hidden;background:var(--b);height:190px}
+.hero svg{display:block;width:100%;height:100%}
+.snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.snow i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.85;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(20px,210px)}}
+.cd{background:var(--y);border-radius:var(--r);text-align:center;padding:14px;margin:12px 0}
+.cd b{font-size:26px;color:var(--navy)}
+.bp{display:flex;border-radius:var(--r);background:#fff;border:2px solid var(--b);margin:10px 0;overflow:hidden}
+.bpm{flex:1;padding:12px}.stub{width:84px;border-left:3px dashed var(--b);background:var(--y);padding:10px 6px;text-align:center;font-size:12px}
+.stub b{display:block;font-size:20px;color:var(--navy)}
+.bp .tg{font-size:12px;font-weight:700;color:var(--navy);background:var(--b);display:inline-block;border-radius:8px;padding:0 8px}
+.rt{display:flex;align-items:center;justify-content:space-between;font-size:26px;font-weight:800;color:var(--navy);margin:4px 0}
+.rt span{font-size:16px}.mut{color:#5d6670;font-size:13px}
+.days{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px}
+.days button{flex:0 0 74px;min-height:72px;border:2px solid var(--b);background:#fff;border-radius:var(--r);font:inherit;color:var(--navy);cursor:pointer}
+.days button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.days b{display:block;font-size:17px}
+.sum{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--y);border-radius:var(--r);padding:10px 12px;margin:4px 0 12px;font-size:13px}
+.sum .row{display:flex;justify-content:space-between;gap:8px;cursor:pointer}
+.sum .more{display:none;margin-top:6px}.sum.open .more{display:block}
+a.btn,button.sm{display:inline-block;min-height:44px;line-height:44px;padding:0 14px;border-radius:12px;background:var(--navy);color:#fff;text-decoration:none;border:0;font:inherit;font-size:14px;cursor:pointer}
+button.sm{line-height:1;background:var(--b);color:var(--navy)}
+a.btn[href*="google.com/maps"]{display:inline-flex;align-items:center;gap:8px;background:var(--navy)}
+a.btn[href*="google.com/maps"]::before{content:"";width:30px;height:30px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 9l9-3 10 3 9-3v18l-9 3-10-3-9 3z' fill='%23FFF1A8'/%3E%3Cpath d='M11 6v18M21 9v18' stroke='%23BFE0F5' stroke-width='2' fill='none'/%3E%3Cpath d='M3 25q6-8 10-3t8-6' stroke='%23F28B82' stroke-width='1.6' stroke-dasharray='2 2' fill='none'/%3E%3Cpath d='M22 3a5.5 5.5 0 0 1 5.500 5.500c0 4.500-5.500 10-5.500 10s-5.500-5.500-5.500-10A5.500 5.500 0 0 1 22 3z' fill='%23F28B82' stroke='%23fff' stroke-width='1.2'/%3E%3Ccircle cx='20.200' cy='8' r='.9' fill='%231F3A5F'/%3E%3Ccircle cx='23.800' cy='8' r='.9' fill='%231F3A5F'/%3E%3Cpath d='M20.600 10.200q1.400 1.300 2.800 0' stroke='%231F3A5F' stroke-width='.9' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.it{border-radius:var(--r);padding:12px 14px;margin:0;border:2px solid transparent}
+.s{background:#DCEEFB}.f{background:#FFE8A3}.b{background:#FADADD}.n,.a,.h{background:#EEEAE2}
+.it h3{margin:0;font-size:16px}.it .t{font-weight:700;color:var(--navy)}
+.it p{margin:2px 0;font-size:13.5px}.must{background:#e0524a;color:#fff;border-radius:8px;font-size:11px;padding:1px 7px;margin-left:6px}
+.ck{display:flex;align-items:center;gap:8px;min-height:44px}.ck input{width:22px;height:22px}
+.done h3{text-decoration:line-through;opacity:.55}
+.mv{margin:6px 0 6px 18px;padding:6px 10px;border-left:4px dotted var(--navy);font-size:13px;color:#33475f}
+.pop{animation:pop .45s cubic-bezier(.34,1.56,.64,1) both;animation-delay:calc(var(--i)*60ms)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}}
+input[type=text],input[type=number],textarea{font:inherit;border:2px solid var(--b);border-radius:12px;padding:8px 10px;min-height:44px;width:100%}
+.fl{display:flex;gap:8px}.fl>*{flex:1}.fl>button{flex:0 0 auto}
+.bar{height:12px;background:var(--b);border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--navy);transition:width .4s}
+.tabs{display:flex;gap:8px}.tabs button{flex:1;min-height:48px;border:2px solid var(--b);background:#fff;border-radius:var(--r);font:inherit;color:var(--navy);font-weight:700}
+.tabs button.on{background:var(--navy);color:#fff}
+.li{display:flex;align-items:center;gap:8px;min-height:48px;border-bottom:1px solid #eee}.li label{flex:1}.li input[type=checkbox]{width:22px;height:22px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.snow{display:none}}
+details.acc{margin:10px 0;border:2px solid var(--b);border-radius:var(--r);background:#fff}
+details.acc summary{min-height:56px;padding:10px 14px;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary::after{content:"＋";font-size:20px}
+details.acc[open] summary{background:var(--y);border-radius:14px 14px 0 0}
+details.acc[open] summary::after{content:"－"}
+details.acc .body{padding:4px 14px 12px}details.acc .card{margin:8px 0}
+.ph{font-weight:700;color:var(--navy);margin:12px 0 2px}
+table.tb{width:100%;border-collapse:collapse;font-size:13px}table.tb td{border-bottom:1px solid #eee;padding:6px 4px;vertical-align:top}
+</style></head><body><div class="w">
+<header><h1 id="ttl"></h1><small id="sub"></small></header>
+<nav id="nav"></nav>
+<main>
+<section class="sec" id="p0"></section><section class="sec" id="p1"></section>
+<section class="sec" id="p2"></section><section class="sec" id="p3"></section>
+</main></div>
+<script>
+/* ============ 【設定區】所有資料集中於此，修改後即可更新網站 ============ */
+const SHOW_DEMO_TAG=true;            // 確認資料後可改成 false 隱藏「示範」標籤
+const TITLE='結婚兩週年 日本北海道大阪十日之旅', SUB='2026/12/25 – 2027/1/3｜10 天 9 夜';
+const DEPART='2026-12-25T09:15:00+08:00';   // 倒數目標（去程起飛）
+/* 航班：d/a 為「含時區」的起降時間，飛行時數由程式自動計算 */
+const FLIGHTS=[
+ {tag:'去程',al:'星宇航空',no:'JX850',f:'台北桃園 TPE',t:'札幌新千歲 CTS',term:'第一航廈',d:'2026-12-25T09:15:00+08:00',a:'2026-12-25T14:05:00+09:00',dz:'台灣時間',az:'日本時間'},
+ {tag:'國內轉機',al:'日本航空 JAL',no:'JL2000',f:'札幌新千歲 CTS',t:'大阪伊丹 ITM',term:'D 航廈',d:'2027-01-01T09:00:00+09:00',a:'2027-01-01T11:00:00+09:00',dz:'日本時間',az:'日本時間'},
+ {tag:'回程',al:'長榮航空',no:'BR175',f:'神戶 UKB',t:'台北桃園 TPE',term:'第二航廈',d:'2027-01-03T19:00:00+09:00',a:'2027-01-03T21:15:00+08:00',dz:'日本時間',az:'台灣時間'}
+]; /* 【示範／請核對】航廈以實際機票為準 */
+/* 住宿 */
+const HOTELS=[
+ {n:'東橫INN 札幌薄野十字路口',addr:'待填寫（貼上訂房確認信地址）',st:'薄野站',walk:'步行約 3 分',ci:'16:00',co:'10:00',no:'待填寫',pl:'Trip.com',date:'12/25–12/26'},
+ {n:'KOKO HOTEL 旭川站',addr:'待填寫',st:'旭川站',walk:'步行約 2 分',ci:'15:00',co:'11:00',no:'待填寫',pl:'Trip.com',date:'12/26–12/28'},
+ {n:'via inn 札幌（分店待確認）',addr:'待填寫',st:'待確認',walk:'待確認',ci:'15:00',co:'10:00',no:'待填寫',pl:'ikyu',date:'12/28–1/1'},
+ {n:'BRACKETS HOTEL Osaka Hommachi',addr:'待填寫（大阪市中央區本町）',st:'本町站',walk:'步行約 5 分',ci:'15:00',co:'11:00',no:'待填寫',pl:'樂天旅遊',date:'1/1–1/3'}
+]; /* 【示範】車站、步行時間、入住時間皆為暫定值 */
+/* 氣候預設值（天氣 API 取得失敗時使用）*/
+const BASE={sp:{i:'❄️',hi:-1,lo:-7,p:60,c:'札幌'},as:{i:'🌨️',hi:-4,lo:-12,p:60,c:'旭川'},os:{i:'⛅',hi:10,lo:3,p:20,c:'大阪'}};
+const COORD={sp:[43.06,141.35],as:[43.77,142.36],os:[34.69,135.5]};
+/* 每日行程。P(時間,類型,名稱,細節,交通)；類型 s景點 f美食 b購物 n/a/h機場飯店
+   交通：{v:工具,r:路線方向,s:起站,e:迄站,m:分鐘,w:步行分鐘} 或 {v:'walk',dist:'距離',m:分鐘} */
+const P=(t,k,n,x={},mv=null,q=n)=>({t,k,n,x,mv,q});
+const walk=(dist,m)=>({v:'walk',dist,m});
+const DAYS=[ /* 【依您的安排＋建議時間；mv.f=票價、mv.y=可加總的日圓（含估算）】 */
+{dt:'2026-12-25',c:'sp',h:0,it:[
+ P('14:05','a','抵達新千歲機場 CTS',{note:'預留 45 分鐘入境、領行李，14:50 起開始行程'},null,'新千歲機場'),
+ P('16:00','h','東橫INN 札幌薄野十字路口 入住',{note:'辦理入住、放行李'},{v:'JR 快速 Airport＋地下鐵南北線',r:'往札幌→薄野',s:'新千歲機場站',e:'薄野站',m:55,w:3,f:'JR ¥1,230＋地鐵 ¥210＝¥1,440／人',y:1440},HOTELS[0].n),
+ P('17:30','s','札幌慕尼黑聖誕市集（大通公園）',{stay:'約 2 小時',must:1,note:'12/25 是最後一天，11:00–21:00（最後點餐 20:45）；攤販整理見「資訊速查」'},walk('1.0 km',14),'札幌慕尼黑聖誕市集 大通公園'),
+ P('19:30','f','晚餐：市集小吃或十勝豚丼',{cu:'十勝豚丼／德式香腸',dish:'炭烤豚丼',bud:'¥1,200–1,800／人',bk:'豚丼店尖峰需候位'},walk('0.3 km',5),'札幌 十勝豚丼')]},
+{dt:'2026-12-26',c:'as',h:1,it:[
+ P('07:15','n','退房，前往新千歲機場',{note:'09:00 前要抵達'},{v:'地下鐵＋JR 快速 Airport',r:'薄野→札幌→新千歲機場',s:'薄野站',e:'新千歲機場站',m:55,w:5,f:'地鐵 ¥210＋JR ¥1,230＝¥1,440／人',y:1440},HOTELS[0].n),
+ P('09:00','a','抵達國內線 SUZUKI 櫃台',{note:'備妥護照、駕照與日文譯本、訂單'},null,'新千歲機場 國內線'),
+ P('09:30','a','北海道女婿租車 取車',{note:'檢查雪胎、車況拍照；還車 12/28 17:30'},null,'新千歲機場 租車'),
+ P('10:40','s','北海道神宮（縮短版）',{stay:'約 40 分鐘',note:'直接參拜、買御守即可'},{v:'自駕',r:'新千歲機場→北海道神宮',s:'新千歲機場',e:'北海道神宮',m:55},'北海道神宮'),
+ P('12:00','f','午餐：拉麵「山嵐天上天下龍我独尊」',{cu:'拉麵',dish:'請依店內菜單',bud:'約 ¥1,000–1,500／人',bk:'請確認營業時間與公休',note:'地址：札幌市南區藤野3條2丁目1-52'},{v:'自駕',r:'神宮→藤野',s:'北海道神宮',e:'藤野',m:35},'札幌市南区藤野3条2丁目1-52'),
+ P('13:30','s','頭大佛／摩艾石像（真駒內滝野靈園）',{stay:'約 40 分鐘',must:1},{v:'自駕',r:'藤野→真駒內滝野靈園',s:'藤野',e:'頭大佛',m:25},'頭大佛 真駒內滝野靈園'),
+ P('14:15','s','國營滝野鈴蘭丘陵公園（雪胎）',{stay:'約 75 分鐘（15:30 前離開）',must:1,note:'冬季營業約 9:00–16:00、停車約 ¥500（去年資料）；200m 長坡去年 1/18 才開，12/26 可能只開部分坡道'},{v:'自駕',r:'靈園→滝野公園',s:'頭大佛',e:'滝野公園',m:5},'國營瀧野鈴蘭丘陵公園'),
+ P('16:50','n','休息站：岩見沢SA（建議）',{note:'札幌往旭川的第一個大型休息站（廁所、餐飲、伴手禮）。想再休息可選之後的「砂川ハイウェイオアシス」。休息約 20 分鐘，並確認油量'},{v:'自駕（道央自動車道）',r:'滝野→札幌→岩見沢SA',s:'滝野公園',e:'岩見沢SA',m:80},'岩見沢SA 下り'),
+ P('18:35','h','KOKO HOTEL 旭川站 入住（先 check in、停車）',{note:'車停飯店，晚餐改搭計程車，才能喝酒'},{v:'自駕',r:'岩見沢SA→旭川',s:'岩見沢SA',e:'KOKO HOTEL',m:85},HOTELS[1].n),
+ P('19:15','f','旭川 大雪地啤酒館 成吉思汗（已預約 19:15）',{cu:'成吉思汗烤羊肉＋精釀啤酒',dish:'成吉思汗',bud:'¥3,000–4,000／人',bk:'已預約 19:15｜單號 SE7572624'},{v:'計程車',r:'飯店→啤酒館',s:'KOKO HOTEL',e:'大雪地啤酒館',m:10,f:'約 ¥1,000（估）',y:1000},'旭川 大雪地啤酒館')]},
+{dt:'2026-12-27',c:'as',h:1,it:[
+ P('08:20','s','青池',{stay:'約 35 分鐘',must:1,note:'07:30 從飯店出發；冬季道路結冰，請放慢'},{v:'自駕',r:'旭川→美瑛',s:'KOKO HOTEL',e:'青池',m:50},'青池 美瑛'),
+ P('08:55','s','白鬚瀑布',{stay:'約 30 分鐘'},{v:'自駕',r:'青池→白鬚瀑布',s:'青池',e:'白鬚瀑布',m:10},'白鬚瀑布 美瑛'),
+ P('10:30','s','旭山動物園（早場）企鵝散步',{stay:'約 2 小時',must:1,note:'冬季開園約 10:30–15:30；企鵝散步通常 11:00／14:30，請查官網'},{v:'自駕',r:'白鬚瀑布→旭山動物園',s:'白鬚瀑布',e:'旭山動物園',m:55},'旭山動物園'),
+ P('12:45','f','午餐：旭川市區（自選，示範）',{cu:'旭川拉麵／燒肉',dish:'依店家',bud:'¥1,000–2,000／人',bk:'依店家'},{v:'自駕',r:'動物園→旭川市區',s:'旭山動物園',e:'市區餐廳',m:30},'旭川站 午餐'),
+ P('14:00','h','回 KOKO HOTEL 放車',{note:'車停飯店，下午改搭計程車，可以試飲'},{v:'自駕',r:'→飯店',s:'市區',e:'KOKO HOTEL',m:10},HOTELS[1].n),
+ P('14:45','s','男山酒造資料館（清酒博物館）',{stay:'約 1 小時',note:'9:00–17:00，入館免費；試飲約至 16:30（不開車可試飲）'},{v:'計程車',r:'飯店→男山',s:'KOKO HOTEL',e:'男山酒造資料館',m:25,f:'約 ¥2,500（估）',y:2500},'男山酒造資料館 旭川'),
+ P('17:00','b','AEON MALL 旭川站前（百貨購物）',{rec:'北海道點心、伴手禮、藥妝',tax:'請以店家公告為準',hr:'約 10:00–21:00（請確認）'},{v:'計程車',r:'男山→旭川站',s:'男山酒造資料館',e:'AEON MALL 旭川站前',m:25,f:'約 ¥2,500（估）',y:2500},'AEON MALL 旭川駅前'),
+ P('19:00','f','晚餐：旭川站周邊（示範）',{cu:'居酒屋',dish:'炸雞、烤物',bud:'¥3,000／人',bk:'建議預約'},walk('0.4 km',6),'旭川站 居酒屋')]},
+{dt:'2026-12-28',c:'sp',h:2,it:[
+ P('08:30','n','退房 KOKO HOTEL，開車往富良野',{},null,HOTELS[1].n),
+ P('10:00','s','富良野雪地摩托車',{stay:'約 1.5 小時',must:1,note:'請先預約並放入待辦'},{v:'自駕',r:'旭川→富良野',s:'KOKO HOTEL',e:'雪地摩托車營業所',m:70},'富良野 雪地摩托車'),
+ P('12:00','f','午餐：富良野壽司（示範，請選店）',{cu:'壽司',dish:'北海道握壽司',bud:'¥2,500–4,000／人',bk:'建議預約'},{v:'自駕',r:'→富良野市區',s:'營業所',e:'壽司店',m:10},'富良野 壽司'),
+ P('13:00','s','森林精靈露台（新富良野王子飯店）',{stay:'約 45 分鐘',note:'白天逛，看不到夜間點燈'},{v:'自駕',r:'壽司店→露台',s:'壽司店',e:'新富良野王子飯店',m:8},'森林精靈露台 富良野'),
+ P('13:45','n','出發前往新千歲機場（約 3 小時，建議中途加油）',{note:'還車前加滿油'},{v:'自駕',r:'富良野→新千歲機場',s:'富良野',e:'新千歲機場',m:180},'新千歲機場 租車'),
+ P('17:30','a','還車（17:30 前）',{note:'加滿油、取回行李'},null,'新千歲機場 租車'),
+ P('19:00','h','via inn 札幌 入住',{},{v:'JR 快速 Airport',r:'機場→札幌',s:'新千歲機場站',e:'札幌站',m:37,w:10,f:'JR ¥1,230',y:1230},'via inn 札幌')]},
+{dt:'2026-12-29',c:'sp',h:2,it:[
+ P('07:20','n','出發前往手稻滑雪場（09:00 前抵達換裝備）',{note:'教練會教換裝備；備妥租借與雪具'},{v:'JR＋巴士',r:'札幌→手稲→滑雪場',s:'札幌站',e:'手稻滑雪場',m:65,w:5,f:'JR ¥360＋滑雪場巴士（待確認）',y:360},'手稻滑雪場'),
+ P('09:00','s','手稻滑雪（已預約一日課）',{stay:'一日',must:1},null,'手稻滑雪場'),
+ P('19:00','f','極み塩熟成 ジンギスカン ゆうひ すすきの店（已預約）',{cu:'成吉思汗烤羊肉',dish:'鹽味熟成羊肉',bud:'¥3,500／人',bk:'已預約｜單號 SE8037287（時間請補）'},{v:'巴士＋JR＋地下鐵',r:'手稻→札幌市區',s:'手稻滑雪場',e:'店家',m:60,w:5,f:'JR ¥360＋地鐵 ¥210（巴士待確認）',y:570},'極み塩熟成 ジンギスカン ゆうひ すすきの店')]},
+{dt:'2026-12-30',c:'sp',h:2,it:[
+ P('07:20','n','出發前往手稻滑雪場（09:00 前抵達換裝備）',{},{v:'JR＋巴士',r:'札幌→手稲→滑雪場',s:'札幌站',e:'手稻滑雪場',m:65,w:5,f:'JR ¥360＋滑雪場巴士（待確認）',y:360},'手稻滑雪場'),
+ P('09:00','s','手稻滑雪（已預約一日課）',{stay:'一日',must:1},null,'手稻滑雪場'),
+ P('19:00','f','晚餐自由安排（示範：湯咖哩／海鮮）',{cu:'湯咖哩',dish:'湯咖哩',bud:'¥1,800／人',bk:'尖峰建議預約'},{v:'巴士＋JR',r:'手稻→札幌',s:'手稻滑雪場',e:'札幌站',m:50,w:10,f:'JR ¥360（巴士待確認）',y:360},'札幌 湯咖哩')]},
+{dt:'2026-12-31',c:'sp',h:2,it:[
+ P('09:30','n','搭 JR 前往小樽',{},{v:'JR 快速 Airport',r:'札幌→小樽',s:'札幌站',e:'小樽站',m:35,f:'JR ¥800',y:800},'小樽站'),
+ P('10:30','s','小樽運河',{stay:'約 1.5 小時',must:1},walk('0.9 km',12),'小樽運河'),
+ P('12:30','f','小樽壽司屋通',{cu:'壽司',dish:'海膽、甜蝦',bud:'¥3,000–5,000／人',bk:'假日建議預約'},walk('0.8 km',10),'小樽 壽司屋通'),
+ P('14:30','b','北一硝子・堺町通',{rec:'玻璃工藝、LeTAO 起司蛋糕',tax:'請以店家公告為準',hr:'約 9:00–18:00'},walk('0.5 km',7),'北一硝子 小樽'),
+ P('17:00','h','返回 via inn 札幌休息',{},{v:'JR 快速',r:'小樽→札幌',s:'小樽站',e:'札幌站',m:35,w:12,f:'JR ¥800',y:800},'via inn 札幌'),
+ P('20:00','f','北の大地 かに源 別邸（已預約 20:00）',{cu:'螃蟹料理',dish:'蟹料理',bud:'待確認',bk:'已預約 20:00｜單號 SE7581441'},walk('待確認',10),'北の大地 かに源 別邸 札幌')]},
+{dt:'2027-01-01',c:'os',h:3,it:[
+ P('06:30','n','退房 via inn，前往新千歲機場',{note:'元旦班次較少，建議提早'},{v:'JR 快速 Airport',r:'札幌→新千歲機場',s:'札幌站',e:'新千歲機場站',m:37,w:10,f:'JR ¥1,230',y:1230},HOTELS[2].n),
+ P('09:00','a','JL2000 起飛（D 航廈）：札幌 09:00 → 伊丹 11:00',{note:'國內線，請提早報到'},null,'新千歲機場'),
+ P('11:00','a','抵達大阪伊丹機場 ITM',{note:'預留 45 分鐘領行李，11:45 起開始行程'},null,'大阪伊丹機場'),
+ P('11:45','f','伊丹機場簡單午餐',{cu:'輕食／丼飯',dish:'依店家',bud:'¥1,000／人',bk:'免訂位'},null,'大阪伊丹機場'),
+ P('13:50','s','勝尾寺（勝運達摩寺）',{stay:'約 2 小時',must:1,note:'2027 元旦時間尚未公布；平常約 08:00–17:00、入場 ¥500。元旦人多、箕面方向可能管制，請 12 月底再查官網'},{v:'單軌電車＋阪急＋巴士',r:'伊丹→箕面方向→勝尾寺',s:'大阪機場站',e:'勝尾寺',m:80,w:5,f:'待確認（電車＋巴士）'},'勝尾寺'),
+ P('17:30','h','BRACKETS HOTEL Osaka Hommachi 入住',{},{v:'巴士＋地下鐵',r:'勝尾寺→本町',s:'勝尾寺',e:'本町站',m:75,w:5,f:'待確認'},HOTELS[3].n),
+ P('19:00','f','晚餐（示範）',{cu:'大阪燒',dish:'豬玉燒',bud:'¥1,800／人',bk:'元旦多數店家休息，請先查營業'},walk('0.8 km',10),'本町 大阪燒')]},
+{dt:'2027-01-02',c:'os',h:3,it:[
+ P('10:00','s','【尚未安排】示範：大阪城公園',{stay:'約 2 小時'},{v:'地下鐵',r:'本町→谷町四丁目',s:'本町站',e:'谷町四丁目站',m:8,w:10,f:'約 ¥210（估）',y:210},'大阪城'),
+ P('13:00','f','黑門市場午餐（示範）',{cu:'海鮮串燒',dish:'扇貝、和牛串',bud:'¥2,000／人',bk:'免訂位'},{v:'地下鐵',r:'往日本橋',s:'谷町四丁目站',e:'日本橋站',m:10,w:5,f:'約 ¥210（估）',y:210},'黑門市場'),
+ P('15:30','b','心齋橋・道頓堀（示範）',{rec:'藥妝、服飾',tax:'請以店家公告為準',hr:'約 10:00–21:00'},walk('1.2 km',15),'心齋橋 道頓堀'),
+ P('18:30','f','商業壽喜燒「善」難波心斎橋店？（待您確認店名）',{cu:'壽喜燒／涮涮鍋',dish:'黑毛和牛',bud:'待確認',bk:'強烈建議預約',note:'我找到「善 難波心斎橋店」（全席個室）。若不是您要的「禪」，請告訴我店名'},walk('0.8 km',10),'善 難波心斎橋店 すき焼き')]},
+{dt:'2027-01-03',c:'os',h:3,it:[
+ P('09:30','n','退房，帶行李前往神戶',{note:'三宮站可用置物櫃寄放行李（費用依尺寸，待確認）'},{v:'地下鐵＋阪急神戶線',r:'本町→梅田→神戶三宮',s:'本町站',e:'神戶三宮站',m:50,w:5,f:'地鐵約 ¥250（估）＋阪急 ¥330＝約 ¥580／人',y:580},HOTELS[3].n),
+ P('11:00','s','北野異人館（神戶一日遊）',{stay:'約 1.5 小時',must:1},walk('1.1 km',15),'神戶北野異人館'),
+ P('12:45','f','午餐：南京町（示範）',{cu:'中華小吃',dish:'豚饅、小籠包',bud:'¥1,000–2,000／人',bk:'免訂位'},walk('1.5 km',20),'神戶 南京町'),
+ P('14:00','s','神戶港：美利堅公園／神戶港塔',{stay:'約 1 小時'},walk('0.9 km',12),'神戶港塔 美利堅公園'),
+ P('15:15','a','回三宮取行李，前往神戶機場 UKB',{note:'BR175 19:00 起飛，國際線建議 17:00 前報到；請預留報到時間'},walk('1.5 km',20),'神戶三宮站'),
+ P('16:00','a','抵達神戶機場（第二航廈）',{note:'三宮→神戶機場 約 18 分'},{v:'Port Liner',r:'三宮→神戶機場',s:'三宮站',e:'神戶機場站',m:18,f:'¥340',y:340},'神戶機場'),
+ P('19:00','a','BR175 起飛（第二航廈）→ 台北 21:15',{},null,'神戶機場')]}
+];
+const DEF={todo:['確認護照效期（6 個月以上）','填寫 Visit Japan Web','準備網路（eSIM／網卡）','購買旅平險','兌換日幣','確認餐廳訂位','JR／交通票券確認','下載離線地圖'],
+ pack:['護照','羽絨外套','發熱衣褲','防水雪靴','手套、帽子、圍巾','暖暖包','行動電源與充電線','常備藥品','護唇膏、乳液','折疊購物袋']};
+/* 租車與停車（12/26–12/28）【費用皆待確認，請依實際資訊填寫】 */
+const RENTAL={n:'北海道女婿租車',pick:'12/26 09:30（09:00 先到新千歲國內線 SUZUKI 櫃台）',ret:'12/28 17:30 前，新千歲機場',no:'待填寫',q:'新千歲機場 北海道女婿租車'};
+const PARK=[
+ {d:['12-26'],n:'北海道神宮 停車場',fee:'待確認',q:'北海道神宮 駐車場'},
+ {d:['12-26'],n:'山嵐天上天下龍我独尊（藤野）停車場',fee:'待確認',q:'札幌市南区藤野3条2丁目1-52'},
+ {d:['12-26'],n:'頭大佛（真駒內滝野靈園）停車場',fee:'待確認',q:'真駒内滝野霊園 頭大仏 駐車場'},
+ {d:['12-26'],n:'國營滝野鈴蘭丘陵公園 停車場',fee:'約 ¥500／台（2025–26 冬季資料，請確認）',q:'國營瀧野鈴蘭丘陵公園 停車場'},
+ {d:['12-26','12-27','12-28'],n:'KOKO HOTEL 旭川站 停車場',fee:'待確認（請向飯店確認是否有合約停車場與每晚費用）',q:'KOKO HOTEL 旭川站 停車場'},
+ {d:['12-27'],n:'青池 停車場',fee:'待確認（冬季可能有管制）',q:'青池 美瑛 停車場'},
+ {d:['12-27'],n:'旭山動物園 停車場',fee:'待確認',q:'旭山動物園 停車場'},
+ {d:['12-28'],n:'新富良野王子飯店（森林精靈露台）停車場',fee:'待確認',q:'新富良野王子飯店 停車場'},
+ {d:['12-28'],n:'新千歲機場 還車（北海道女婿租車）',fee:'17:30 前還車，先加滿油',q:'新千歲機場 租車'}];
+const RESTS=[['岩見沢SA（下り）','札幌往旭川的第一個大型休息站，有廁所、餐飲、伴手禮；12/26 建議在這裡休息','岩見沢SA 下り'],['砂川ハイウェイオアシス','第二個休息點，離旭川約 40 分；可再休息、補給（冬季營業時間請確認）','砂川ハイウェイオアシス']];
+const TRANS=[['新千歲機場 ↔ 札幌','JR 快速 Airport','¥1,230'],['札幌市區（1區／2區／3區）','地下鐵','¥210／¥250／¥290（信用卡觸碰乘車有每日上限）'],['札幌 ↔ 小樽','JR 快速','¥800'],['札幌 ↔ 手稲','JR','¥360（手稻站→滑雪場巴士待確認）'],['神戶三宮 ↔ 神戶機場','Port Liner','¥340'],['梅田 ↔ 神戶三宮','阪急神戶線','¥330'],['大阪 ↔ 三ノ宮','JR','¥420'],['大阪市區 1–2 區','Osaka Metro','約 ¥210–250（估）'],['旭川 計程車','飯店↔啤酒館、男山、站前','約 ¥1,000–2,500（估）'],['伊丹→勝尾寺→本町','單軌、阪急、巴士','待確認']];
+const carCard=d=>{const k=d.dt.slice(5),L=PARK.filter(p=>p.d.includes(k));if(!['12-26','12-27','12-28'].includes(k))return'';
+ return`<div class="card"><b>🚗 租車／停車${demo}</b><br><span class="mut">${RENTAL.n}｜取車 ${RENTAL.pick}｜還車 ${RENTAL.ret}</span>${L.map(p=>`<div class="li"><label>🅿️ ${esc(p.n)}<br><span class="mut">費用：${esc(p.fee)}</span></label><a class="btn" href="${mp(p.q)}" target="_blank" rel="noopener">地圖</a></div>`).join('')}</div>`};
+const MKT=[['🍷 熱紅酒','グリューワイン専門店「グリューザウバー」（1丁目）｜サン セバスティアン エッセン＆グリューヴァイン（2丁目）'],['🌭 香腸・熱食（可當晚餐）','ホットチョコレートとソーセージのお店（2丁目）｜プレッツェル キング（2丁目）｜ビストロ ブラザーズ、キッチン・ベル（2丁目）｜KNEIPE とぽす（1丁目）'],['🍺 啤酒','サッポロビール園（2丁目）｜タップ×タップ（1丁目）'],['🍗 炸雞','ファーマーズチキン札幌山鼻店（2丁目）｜北海道ウイングファーム（1丁目）'],['🍰 甜點・咖啡','ハンセンのアーモンド工房 since 1930（2丁目）｜クリスマスコーヒー＆スイーツスタンド（1丁目）｜札幌スイーツとコーヒーのお店（1丁目）'],['🎁 雜貨伴手禮','ドイツの錫と木工品 きこり｜スノードーム｜マトリョーシカ｜グラスギャラリー｜函館クリスマスファクトリー｜デンメアティーハウス（茶）｜オリジナルグッズショップ（1丁目）']];
+const mktCard=d=>d.dt!=='2026-12-25'?'':`<div class="card"><b>🎄 聖誕市集攤販整理${demo}</b><br><span class="mut">依官方 2026 攤販名單分類；官方未列菜單，料理說明為依店名推測。12/25 最後一天，所有攤位皆營業；11:00–21:00，最後點餐 20:45</span>${MKT.map(m=>`<p style="margin:8px 0 0"><b>${m[0]}</b><br>${m[1]}</p>`).join('')}<p class="mut">建議：先在 1 丁目看主樹、喝熱紅酒，再到 2 丁目吃香腸與椒鹽捲餅；市集多為小吃，想吃正餐可再去吃十勝豚丼。</p><a class="btn" href="${mp('札幌慕尼黑聖誕市集 大通公園2丁目')}" target="_blank" rel="noopener">市集地圖</a></div>`;
+const RES=[['12/26 19:15','旭川 大雪地ビール館（成吉思汗）','SE7572624'],['12/29（時間待補）','極み塩熟成 ジンギスカン ゆうひ すすきの店','SE8037287'],['12/31 20:00','北の大地 かに源 別邸','SE7581441']];
+const NEWT=['確認國際駕照／台灣駕照＋日文譯本','預約富良野雪地摩托車（12/28）','確認北海道女婿租車訂單、雪胎與保險','確認各停車場費用與旭川飯店停車','確認企鵝散步、滝野雪胎公園、男山資料館營業時間','12/29–12/30 手稻滑雪課：確認集合時間與租借裝備'];
+const SOUV=[['札幌','白色戀人、Royce\' 生巧克力、Calbee 薯條三兄弟、北菓樓'],['小樽','LeTAO 起司蛋糕、北一硝子'],['旭川','旭川拉麵伴手禮、男山清酒'],['大阪','551 蓬萊、章魚燒仙貝、阿倍野 HARUKAS 點心']];
+const LB={stay:'⏱ 停留',cu:'🍜 料理',dish:'⭐ 招牌',bud:'💴 預算',bk:'📞 訂位',rec:'🛍 推薦',tax:'🧾 退稅',hr:'🕒 營業',note:'📝 備註'};
+/* ====================== 以下為程式 ====================== */
+const $=s=>document.querySelector(s),WK='日一二三四五六';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const demo=SHOW_DEMO_TAG?'<span class="tag">示範</span>':'';
+const mp=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+let S={done:{},exp:{},rate:0.21,budget:0,todo:null,pack:null,info:{res:'',ins:''}};
+try{Object.assign(S,JSON.parse(localStorage.getItem('trip1')||'{}'))}catch(e){}
+S.todo=S.todo||DEF.todo.map(t=>({t,d:0}));S.pack=S.pack||DEF.pack.map(t=>({t,d:0}));
+const save=()=>{try{localStorage.setItem('trip1',JSON.stringify(S))}catch(e){}};if((S.v||0)<2){NEWT.forEach(t=>S.todo.push({t,d:0}));S.v=2;save()}
+let tab=0,day=0,ctab='todo';const API={};
+$('#ttl').textContent=TITLE;$('#sub').textContent=SUB;document.title=TITLE;
+const NAV=['📋|總覽','🗓️|每日行程','✅|行前清單','🏨|資訊速查'];
+$('#nav').innerHTML=NAV.map((n,i)=>{const[a,b]=n.split('|');return`<button onclick="show(${i})"><span>${a}</span>${b}</button>`}).join('');
+function show(i,scroll){tab=i;document.querySelectorAll('.sec').forEach((s,j)=>s.classList.toggle('on',i==j));
+ document.querySelectorAll('#nav button').forEach((b,j)=>b.classList.toggle('on',i==j));[r0,r1,r2,r3][i]();if(scroll)$('#nav').scrollIntoView()}
+const back='<button class="back" onclick="$(\'#nav\').scrollIntoView()">⬆ 返回主選單</button>';
+const hm=s=>s.slice(11,16),md=s=>+s.slice(5,7)+'/'+ +s.slice(8,10);
+function dur(f){const m=Math.round((new Date(f.a)-new Date(f.d))/6e4);return Math.floor(m/60)+'h'+String(m%60).padStart(2,'0')+'m'}
+const jst=()=>new Date(Date.now()+9*36e5);
+/* ---- 總覽 ---- */
+function r0(){
+ const flakes=Array.from({length:26},(_,i)=>`<i style="left:${(i*37)%100}%;animation-duration:${7+(i%6)*2}s;animation-delay:-${(i*1.3)%9}s;width:${4+i%3*2}px;height:${4+i%3*2}px"></i>`).join('');
+ $('#p0').innerHTML=`<div class="hero"><svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice"><rect width="400" height="190" fill="#BFE0F5"/><circle cx="330" cy="40" r="20" fill="#FFF1A8"/><polygon points="0,150 90,60 170,150" fill="#8fb8d6"/><polygon points="110,150 220,45 330,150" fill="#7aa6c9"/><polygon points="220,150 320,80 400,150" fill="#8fb8d6"/><polygon points="196,68 220,45 244,68 232,64 220,72 208,64" fill="#fff"/><rect y="140" width="400" height="50" fill="#fff"/><g fill="#4f7a64"><polygon points="40,150 55,100 70,150"/><polygon points="68,152 80,110 92,152"/><polygon points="320,150 335,98 350,150"/></g><rect x="165" y="118" width="50" height="34" fill="#FFF1A8" stroke="#1F3A5F" stroke-width="2"/><polygon points="160,118 190,94 220,118" fill="#1F3A5F"/><rect x="183" y="132" width="14" height="20" fill="#1F3A5F"/></svg><div class="snow">${flakes}</div></div>
+ <div class="cd" id="cd"></div><h2>✈️ 登機證${demo}</h2>${FLIGHTS.map(bp).join('')}${back}`;tick()}
+function bp(f){return`<div class="bp"><div class="bpm"><span class="tg">${f.tag}｜${f.al} ${f.no}</span><div class="rt"><b>${f.f.split(' ').pop()}</b><span>✈</span><b>${f.t.split(' ').pop()}</b></div>
+<div class="mut">${f.f.replace(/ [A-Z]{3}$/,'')} → ${f.t.replace(/ [A-Z]{3}$/,'')}</div>
+<div style="font-size:13px;margin-top:6px">${md(f.d)} 起飛 <b>${hm(f.d)}</b>（${f.dz}）<br>${md(f.a)} 抵達 <b>${hm(f.a)}</b>（${f.az}）</div></div>
+<div class="stub">航廈<b style="font-size:14px">${f.term}</b>飛行<b>${dur(f)}</b></div></div>`}
+function tick(){const el=$('#cd');if(!el)return;const now=Date.now(),st=new Date(DEPART).getTime(),end=new Date('2027-01-03T21:15:00+08:00').getTime();
+ if(now<st){const s=Math.floor((st-now)/1e3);el.innerHTML=`距離出發還有<br><b>${Math.floor(s/86400)}</b> 天 <b>${Math.floor(s%86400/3600)}</b> 時 <b>${Math.floor(s%3600/60)}</b> 分`}
+ else if(now<end){const j=jst(),ds=j.toISOString().slice(0,10),n=Math.floor((new Date(ds)-new Date(DAYS[0].dt))/864e5)+1,hhmm=j.toISOString().slice(11,16);
+  let nx='今日行程已結束';const d=DAYS.find(x=>x.dt==ds);if(d){const i=d.it.find(x=>x.t>hhmm);if(i)nx=`${i.t} ${i.n}`}
+  el.innerHTML=`旅行第 <b>${n}</b> 天<br><span style="font-size:14px">下一個行程：${esc(nx)}</span>`}
+ else el.innerHTML='旅程結束，歡迎回家 🏠'}
+setInterval(tick,3e4);
+/* ---- 每日行程 ---- */
+function wx(d){const b=BASE[d.c],a=API[d.c+d.dt];let w={...b,src:'示範氣候'};
+ if(a){const c=a.c;w={...b,hi:a.hi,lo:a.lo,p:a.p,i:c<3?'☀️':c<50?'☁️':c<70?'🌧️':(c>=71&&c<=77)||c>=85?'❄️':'🌧️',src:'預報'}}
+ w.tip=w.hi<=0?'羽絨外套、發熱衣、防水雪靴、手套帽子':w.hi<12?'厚外套、發熱衣、圍巾':'大衣＋洋蔥式穿搭';return w}
+function r1(){
+ $('#p1').innerHTML=`<h2>🗓️ 選擇日期</h2><div class="days">${DAYS.map((d,i)=>{const t=new Date(d.dt);return`<button class="${i==day?'on':''}" onclick="day=${i};r1()">${md(d.dt)}<b>週${WK[t.getUTCDay()]}</b>第 ${i+1} 天</button>`}).join('')}</div><div id="dv"></div>${back}`;rDay()}
+function rDay(){const d=DAYS[day],h=HOTELS[d.h],w=wx(d);let i=0;
+ const exp=S.exp[d.dt]||[],tot=exp.reduce((a,e)=>a+e.a,0);
+ let html=`<div class="sum" id="sum" onclick="this.classList.toggle('open')"><div class="row"><span>${w.i} ${w.c} ${w.lo}°～${w.hi}°C｜雨 ${w.p}%</span><span>🏨 ${esc(h.n.slice(0,10))}…</span></div><div class="more">👕 ${w.tip}<small>（${w.src}）</small><br>🏨 ${esc(h.n)}<br>📍 ${esc(h.addr)}｜🚉 ${h.st}<br><a class="btn" href="${mp(h.n)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">在 Google 地圖開啟</a></div></div>`;
+ d.it.forEach((it,k)=>{
+  if(it.mv){const m=it.mv;html+=`<div class="mv pop" style="--i:${i++}">${m.v=='walk'?`🚶 步行 ${m.dist}，約 ${m.m} 分鐘`:`${/自駕/.test(m.v)?'🚗':'🚆'} ${esc(m.v)}｜${esc(m.r)}<br>${esc(m.s)} → ${esc(m.e)}，約 ${m.m} 分鐘${m.w?`<br>🚶 ＋步行 ${m.w} 分鐘`:''}${m.f?`<br>💴 ${esc(m.f)}`:''}`}</div>`}
+  const key=d.dt+'-'+k,ok=S.done[key];
+  html+=`<div class="it ${it.k} pop ${ok?'done':''}" style="--i:${i++}"><div class="ck"><input type="checkbox" ${ok?'checked':''} onchange="S.done['${key}']=this.checked;save();rDay()"><span class="t">${it.t}</span><h3>${esc(it.n)}${it.x.must?'<span class="must">必去</span>':''}</h3></div>
+  ${Object.keys(it.x).filter(x=>LB[x]).map(x=>`<p>${LB[x]}：${esc(it.x[x])}</p>`).join('')}<a class="btn" style="margin-top:6px" href="${mp(it.q)}" target="_blank" rel="noopener">地圖</a></div>`});
+ {const ty=d.it.reduce((a,i)=>a+(i.mv&&i.mv.y||0),0);if(ty)html+=`<div class="card">🚆 當日大眾運輸預估：¥${ty.toLocaleString()}／人（含估算）</div>`}
+ html+=`<h2>💴 當日花費${demo}</h2><div class="card"><div class="fl"><input type="number" id="ey" placeholder="日圓金額"><input type="text" id="en" placeholder="備註"><button class="sm" onclick="addE()">新增</button></div>
+ <div class="mut" style="margin:6px 0">匯率 1 JPY = <input type="number" step="0.001" style="width:90px;min-height:36px" value="${S.rate}" onchange="S.rate=+this.value||0.21;save();rDay()"> TWD</div>
+ ${exp.map((e,j)=>`<div class="li"><label>${esc(e.n||'花費')}　¥${e.a.toLocaleString()}（≈NT$${Math.round(e.a*S.rate).toLocaleString()}）</label><button class="sm" onclick="S.exp['${d.dt}'].splice(${j},1);save();rDay()">刪</button></div>`).join('')}
+ <b>當日合計：¥${tot.toLocaleString()}（≈NT$${Math.round(tot*S.rate).toLocaleString()}）</b></div>`;
+ $('#dv').innerHTML=html}
+function addE(){const a=+$('#ey').value;if(!a)return;(S.exp[DAYS[day].dt]=S.exp[DAYS[day].dt]||[]).push({a,n:$('#en').value});save();rDay()}
+/* ---- 行前清單 ---- */
+function r2(){const L=S[ctab],all=S.todo.concat(S.pack),dn=x=>x.filter(i=>i.d).length;
+ const pct=a=>a.length?Math.round(dn(a)/a.length*100):0;
+ $('#p2').innerHTML=`<h2>✅ 準備進度</h2><div class="card">整體 ${dn(all)} / ${all.length} 項（${pct(all)}%）<div class="bar"><i style="width:${pct(all)}%"></i></div><p class="mut">行前待辦 ${dn(S.todo)}/${S.todo.length}｜行李準備 ${dn(S.pack)}/${S.pack.length}</p></div>
+ <div class="tabs"><button class="${ctab=='todo'?'on':''}" onclick="ctab='todo';r2()">行前待辦</button><button class="${ctab=='pack'?'on':''}" onclick="ctab='pack';r2()">行李準備</button></div>
+ <div class="card">${L.map((x,i)=>`<div class="li"><input type="checkbox" ${x.d?'checked':''} onchange="S[ctab][${i}].d=this.checked;save();r2()"><label>${esc(x.t)}</label><button class="sm" onclick="S[ctab].splice(${i},1);save();r2()">刪</button></div>`).join('')}
+ <div class="fl" style="margin-top:8px"><input type="text" id="nt" placeholder="新增項目"><button class="sm" onclick="const v=$('#nt').value.trim();if(v){S[ctab].push({t:v,d:0});save();r2()}">新增</button></div></div>${demo}${back}`}
+/* ---- 住宿與速查 ---- */
+const acc=(t,b,o)=>`<details class="acc"${o?' open':''}><summary>${t}</summary><div class="body">${b}</div></details>`;
+const mapBtn=q=>`<a class="btn" href="${mp(q)}" target="_blank" rel="noopener">地圖</a>`;
+function parkHtml(){const D=[['12-26','12/26（六）'],['12-27','12/27（日）'],['12-28','12/28（一）']];
+ return `<div class="card"><b>${RENTAL.n}</b><br>取車：${RENTAL.pick}<br>還車：${RENTAL.ret}<br>訂單編號：${RENTAL.no}<br>${mapBtn(RENTAL.q)}</div>`+
+ D.map(([k,l])=>`<div class="ph">🅿️ ${l}</div>`+PARK.filter(p=>p.d.includes(k)).map(p=>`<div class="li"><label>${esc(p.n)}<br><span class="mut">費用：${esc(p.fee)}</span></label>${mapBtn(p.q)}</div>`).join('')+(k=='12-26'?`<div class="ph">☕ 12/26 開車休息站</div>`+RESTS.map(r=>`<div class="li"><label>${r[0]}<br><span class="mut">${r[1]}</span></label>${mapBtn(r[2])}</div>`).join(''):'')).join('')}
+const mktBody=()=>`<p class="mut">依官方 2026 攤販名單分類；官方未列菜單，料理說明為依店名推測。12/25 最後一天，11:00–21:00，最後點餐 20:45；1 丁目為主樹與活動區，2 丁目為美食與雜貨。</p>`+MKT.map(m=>`<p style="margin:8px 0 0"><b>${m[0]}</b><br>${m[1]}</p>`).join('')+`<p class="mut">建議：先在 1 丁目看主樹拍照，再到 2 丁目吃熱食；全會場可刷卡與電子支付；最後一天人多，熱門品項可能售完。</p>`;
+function r3(){let grand=0;for(const k in S.exp)grand+=S.exp[k].reduce((a,e)=>a+e.a,0);const nt=Math.round(grand*S.rate);
+ const dayT=DAYS.map(d=>[d.dt,d.it.reduce((a,i)=>a+(i.mv&&i.mv.y||0),0)]).filter(x=>x[1]),tt=dayT.reduce((a,x)=>a+x[1],0);
+ $('#p3').innerHTML=`<h2>📚 資訊速查</h2><p class="mut" style="margin:0">點標題可縮合／展開</p>`+
+ acc('🏨 住宿速查'+demo,HOTELS.map(h=>`<div class="card"><b>${esc(h.n)}</b><br><span class="mut">${h.date}｜${h.pl}</span><br>📍 ${esc(h.addr)}<br>🚉 ${h.st}（${h.walk}）<br>🕒 入住 ${h.ci}／退房 ${h.co}<br>🔖 訂單編號：${h.no}<br>${mapBtn(h.n)}</div>`).join(''),1)+
+ acc('🎄 聖誕市集整理'+demo,mktBody())+
+ acc('🅿️ 停車場資訊（12/26–12/28）'+demo,parkHtml())+
+ acc('🚆 大眾運輸費用'+demo,`<table class="tb">${TRANS.map(r=>`<tr><td><b>${r[0]}</b><br><span class="mut">${r[1]}</span></td><td>${r[2]}</td></tr>`).join('')}</table><p><b>每日預估（每人）</b><br>${dayT.map(x=>md(x[0])+'：¥'+x[1].toLocaleString()).join('<br>')}<br><b>合計約 ¥${tt.toLocaleString()}（≈NT$${Math.round(tt*S.rate).toLocaleString()}）</b></p><p class="mut">票價依 2026 年公開資料整理（JR 北海道為 2025/4 改定後）；標「估」或「待確認」者請出發前再查。</p>`)+
+ acc('🌤 天氣概況',`${Object.values(BASE).map(b=>`${b.i} ${b.c}：約 ${b.lo}°～${b.hi}°C，降水機率約 ${b.p}%`).join('<br>')}<p class="mut">每日頁會嘗試載入預報（出發前約 16 天內），失敗則顯示氣候預設值。</p>`)+
+ acc('🎁 伴手禮與退稅'+demo,`${SOUV.map(s=>`<b>${s[0]}</b>：${s[1]}`).join('<br>')}<p class="mut">🧾 日本退稅規定近期調整，請以店家與官方公告為準，並攜帶護照。</p>`)+
+ acc('🆘 緊急電話與速查',`<b>緊急電話</b><br>🚓 警察 <a href="tel:110">110</a>｜🚒 消防、救護 <a href="tel:119">119</a>｜🚢 海上事故 <a href="tel:118">118</a><br><b>餐廳訂位</b><br>${RES.map(r=>`${r[0]}｜${r[1]}<br>🔖 <b>${r[2]}</b>`).join('<hr style="border:0;border-top:1px solid #eee">')}<br><br><b>其他訂位備註</b><textarea rows="3" placeholder="待填寫" onchange="S.info.res=this.value;save()">${esc(S.info.res)}</textarea><b>保險資料</b><textarea rows="3" placeholder="待填寫" onchange="S.info.ins=this.value;save()">${esc(S.info.ins)}</textarea>`)+
+ acc('💰 花費總覽',`總支出：¥${grand.toLocaleString()}（≈NT$${nt.toLocaleString()}）<br>預算上限（NT$）<input type="number" value="${S.budget||''}" placeholder="可自行設定" onchange="S.budget=+this.value;save();r3()">${S.budget?`<p><b>剩餘：NT$${(S.budget-nt).toLocaleString()}</b></p>`:''}${DAYS.map(d=>{const t=(S.exp[d.dt]||[]).reduce((a,e)=>a+e.a,0);return t?`<div class="mut">${md(d.dt)}：¥${t.toLocaleString()}</div>`:''}).join('')}`)+back}
+/* ---- 天氣 API（失敗時自動使用預設值）---- */
+Object.keys(COORD).forEach(k=>{try{fetch(`https://api.open-meteo.com/v1/forecast?latitude=${COORD[k][0]}&longitude=${COORD[k][1]}&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FTokyo&forecast_days=16`).then(r=>r.json()).then(j=>{const d=j.daily;d.time.forEach((t,i)=>API[k+t]={hi:Math.round(d.temperature_2m_max[i]),lo:Math.round(d.temperature_2m_min[i]),p:d.precipitation_probability_max[i],c:d.weathercode[i]});if(tab==1)rDay()}).catch(()=>{})}catch(e){}});
+/* 預設開啟：旅程期間自動選到今天 */
+const t0=jst().toISOString().slice(0,10),ix=DAYS.findIndex(d=>d.dt==t0);if(ix>=0)day=ix;
+show(0);
+</script></body></html>
