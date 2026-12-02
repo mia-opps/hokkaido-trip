@@ -89,10 +89,10 @@ const FLIGHTS=[
 ]; /* 【示範／請核對】航廈以實際機票為準 */
 /* 住宿 */
 const HOTELS=[
- {n:'東橫INN 札幌薄野十字路口',addr:'待填寫（貼上訂房確認信地址）',st:'薄野站',walk:'步行約 3 分',ci:'16:00',co:'10:00',no:'待填寫',pl:'Trip.com',date:'12/25–12/26'},
- {n:'KOKO HOTEL 旭川站',addr:'待填寫',st:'旭川站',walk:'步行約 2 分',ci:'15:00',co:'11:00',no:'待填寫',pl:'Trip.com',date:'12/26–12/28'},
- {n:'via inn 札幌（分店待確認）',addr:'待填寫',st:'待確認',walk:'待確認',ci:'15:00',co:'10:00',no:'待填寫',pl:'ikyu',date:'12/28–1/1'},
- {n:'BRACKETS HOTEL Osaka Hommachi',addr:'待填寫（大阪市中央區本町）',st:'本町站',walk:'步行約 5 分',ci:'15:00',co:'11:00',no:'待填寫',pl:'樂天旅遊',date:'1/1–1/3'}
+ {n:'東橫INN 札幌薄野十字路口',addr:'待填寫（貼上訂房確認信地址）',st:'薄野站',walk:'步行約 3 分',ci:'16:00',co:'10:00',no:'1616330242154535',pl:'Trip.com',date:'12/25–12/26',bf:'含早餐',pay:'NT$2,505｜12/18 渣打信用卡扣款'},
+ {n:'KOKO HOTEL 旭川站',addr:'待填寫',st:'旭川站',walk:'步行約 2 分',ci:'15:00',co:'11:00',no:'1616329620147321',pl:'Trip.com',date:'12/26–12/28',bf:'含早餐',pay:'NT$4,774｜12/22 渣打信用卡扣款'},
+ {n:'JR西日本 ヴィアインプライム札幌大通＜鈴蘭の湯＞',addr:'〒060-0063 札幌市中央區南3條西2-10-1（電話 011-513-5489）',st:'大通站／薄野站',walk:'步行約 4 分',ci:'15:00',co:'10:00',no:'IN1664733822',pl:'ikyu',date:'12/28–1/1',bf:'含早餐',pay:'¥75,760｜12/29 兆豐信用卡扣款（尚未扣）'},
+ {n:'BRACKETS HOTEL Osaka Hommachi',addr:'待填寫（大阪市中央區本町）',st:'本町站',walk:'步行約 5 分',ci:'15:00',co:'11:00',no:'22315094104522、22315094128368',pl:'樂天旅遊',date:'1/1–1/3',bf:'不含早餐',pay:'NT$1,959｜台新信用卡已付'}
 ]; /* 【示範】車站、步行時間、入住時間皆為暫定值 */
 /* 氣候預設值（天氣 API 取得失敗時使用）*/
 const BASE={sp:{i:'❄️',hi:-1,lo:-7,p:60,c:'札幌'},as:{i:'🌨️',hi:-4,lo:-12,p:60,c:'旭川'},os:{i:'⛅',hi:10,lo:3,p:20,c:'大阪'}};
@@ -134,24 +134,24 @@ const DAYS=[ /* 【依您的安排＋建議時間；mv.f=票價、mv.y=可加總
  P('13:00','s','森林精靈露台（新富良野王子飯店）',{stay:'約 45 分鐘',note:'白天逛，看不到夜間點燈'},{v:'自駕',r:'壽司店→露台',s:'壽司店',e:'新富良野王子飯店',m:8},'森林精靈露台 富良野'),
  P('13:45','n','出發前往新千歲機場（約 3 小時，建議中途加油）',{note:'還車前加滿油'},{v:'自駕',r:'富良野→新千歲機場',s:'富良野',e:'新千歲機場',m:180},'新千歲機場 租車'),
  P('17:30','a','還車（17:30 前）',{note:'加滿油、取回行李'},null,'新千歲機場 租車'),
- P('19:00','h','via inn 札幌 入住',{},{v:'JR 快速 Airport',r:'機場→札幌',s:'新千歲機場站',e:'札幌站',m:37,w:10,f:'JR ¥1,230',y:1230},'via inn 札幌')]},
+ P('19:00','h','ヴィアインプライム札幌大通 入住',{},{v:'JR 快速 Airport＋地下鐵南北線',r:'機場→札幌→大通',s:'新千歲機場站',e:'大通站',m:50,w:4,f:'JR ¥1,230＋地鐵 ¥210＝¥1,440／人',y:1440},'ヴィアインプライム札幌大通')]},
 {dt:'2026-12-29',c:'sp',h:2,it:[
- P('07:20','n','出發前往手稻滑雪場（09:00 前抵達換裝備）',{note:'教練會教換裝備；備妥租借與雪具'},{v:'JR＋巴士',r:'札幌→手稲→滑雪場',s:'札幌站',e:'手稻滑雪場',m:65,w:5,f:'JR ¥360＋滑雪場巴士（待確認）',y:360},'手稻滑雪場'),
+ P('07:20','n','出發前往手稻滑雪場（09:00 前抵達換裝備）',{note:'教練會教換裝備；備妥租借與雪具'},{v:'JR＋巴士',r:'大通→札幌→手稲→滑雪場',s:'大通站',e:'手稻滑雪場',m:75,w:5,f:'地鐵 ¥210＋JR ¥360＋滑雪場巴士（待確認）',y:570},'手稻滑雪場'),
  P('09:00','s','手稻滑雪（已預約一日課）',{stay:'一日',must:1},null,'手稻滑雪場'),
  P('19:00','f','極み塩熟成 ジンギスカン ゆうひ すすきの店（已預約）',{cu:'成吉思汗烤羊肉',dish:'鹽味熟成羊肉',bud:'¥3,500／人',bk:'已預約｜單號 SE8037287（時間請補）'},{v:'巴士＋JR＋地下鐵',r:'手稻→札幌市區',s:'手稻滑雪場',e:'店家',m:60,w:5,f:'JR ¥360＋地鐵 ¥210（巴士待確認）',y:570},'極み塩熟成 ジンギスカン ゆうひ すすきの店')]},
 {dt:'2026-12-30',c:'sp',h:2,it:[
- P('07:20','n','出發前往手稻滑雪場（09:00 前抵達換裝備）',{},{v:'JR＋巴士',r:'札幌→手稲→滑雪場',s:'札幌站',e:'手稻滑雪場',m:65,w:5,f:'JR ¥360＋滑雪場巴士（待確認）',y:360},'手稻滑雪場'),
+ P('07:20','n','出發前往手稻滑雪場（09:00 前抵達換裝備）',{},{v:'JR＋巴士',r:'大通→札幌→手稲→滑雪場',s:'大通站',e:'手稻滑雪場',m:75,w:5,f:'地鐵 ¥210＋JR ¥360＋滑雪場巴士（待確認）',y:570},'手稻滑雪場'),
  P('09:00','s','手稻滑雪（已預約一日課）',{stay:'一日',must:1},null,'手稻滑雪場'),
- P('19:00','f','晚餐自由安排（示範：湯咖哩／海鮮）',{cu:'湯咖哩',dish:'湯咖哩',bud:'¥1,800／人',bk:'尖峰建議預約'},{v:'巴士＋JR',r:'手稻→札幌',s:'手稻滑雪場',e:'札幌站',m:50,w:10,f:'JR ¥360（巴士待確認）',y:360},'札幌 湯咖哩')]},
+ P('19:00','f','晚餐自由安排（示範：湯咖哩／海鮮）',{cu:'湯咖哩',dish:'湯咖哩',bud:'¥1,800／人',bk:'尖峰建議預約'},{v:'巴士＋JR＋地下鐵',r:'手稻→札幌→大通',s:'手稻滑雪場',e:'大通站',m:60,w:4,f:'JR ¥360＋地鐵 ¥210（巴士待確認）',y:570},'札幌 湯咖哩')]},
 {dt:'2026-12-31',c:'sp',h:2,it:[
- P('09:30','n','搭 JR 前往小樽',{},{v:'JR 快速 Airport',r:'札幌→小樽',s:'札幌站',e:'小樽站',m:35,f:'JR ¥800',y:800},'小樽站'),
+ P('09:30','n','搭 JR 前往小樽',{},{v:'地下鐵＋JR 快速',r:'大通→札幌→小樽',s:'大通站',e:'小樽站',m:45,f:'地鐵 ¥210＋JR ¥800＝¥1,010／人',y:1010},'小樽站'),
  P('10:30','s','小樽運河',{stay:'約 1.5 小時',must:1},walk('0.9 km',12),'小樽運河'),
  P('12:30','f','小樽壽司屋通',{cu:'壽司',dish:'海膽、甜蝦',bud:'¥3,000–5,000／人',bk:'假日建議預約'},walk('0.8 km',10),'小樽 壽司屋通'),
  P('14:30','b','北一硝子・堺町通',{rec:'玻璃工藝、LeTAO 起司蛋糕',tax:'請以店家公告為準',hr:'約 9:00–18:00'},walk('0.5 km',7),'北一硝子 小樽'),
- P('17:00','h','返回 via inn 札幌休息',{},{v:'JR 快速',r:'小樽→札幌',s:'小樽站',e:'札幌站',m:35,w:12,f:'JR ¥800',y:800},'via inn 札幌'),
+ P('17:00','h','返回 ヴィアインプライム札幌大通休息',{},{v:'JR 快速＋地下鐵',r:'小樽→札幌→大通',s:'小樽站',e:'大通站',m:45,w:4,f:'JR ¥800＋地鐵 ¥210＝¥1,010／人',y:1010},'ヴィアインプライム札幌大通'),
  P('20:00','f','北の大地 かに源 別邸（已預約 20:00）',{cu:'螃蟹料理',dish:'蟹料理',bud:'待確認',bk:'已預約 20:00｜單號 SE7581441'},walk('待確認',10),'北の大地 かに源 別邸 札幌')]},
 {dt:'2027-01-01',c:'os',h:3,it:[
- P('06:30','n','退房 via inn，前往新千歲機場',{note:'元旦班次較少，建議提早'},{v:'JR 快速 Airport',r:'札幌→新千歲機場',s:'札幌站',e:'新千歲機場站',m:37,w:10,f:'JR ¥1,230',y:1230},HOTELS[2].n),
+ P('06:30','n','退房 ヴィアインプライム札幌大通，前往新千歲機場',{note:'元旦班次較少，建議提早'},{v:'地下鐵＋JR 快速 Airport',r:'大通→札幌→新千歲機場',s:'大通站',e:'新千歲機場站',m:50,w:5,f:'地鐵 ¥210＋JR ¥1,230＝¥1,440／人',y:1440},HOTELS[2].n),
  P('09:00','a','JL2000 起飛（D 航廈）：札幌 09:00 → 伊丹 11:00',{note:'國內線，請提早報到'},null,'新千歲機場'),
  P('11:00','a','抵達大阪伊丹機場 ITM',{note:'預留 45 分鐘領行李，11:45 起開始行程'},null,'大阪伊丹機場'),
  P('11:45','f','伊丹機場簡單午餐',{cu:'輕食／丼飯',dish:'依店家',bud:'¥1,000／人',bk:'免訂位'},null,'大阪伊丹機場'),
@@ -162,7 +162,7 @@ const DAYS=[ /* 【依您的安排＋建議時間；mv.f=票價、mv.y=可加總
  P('10:00','s','【尚未安排】示範：大阪城公園',{stay:'約 2 小時'},{v:'地下鐵',r:'本町→谷町四丁目',s:'本町站',e:'谷町四丁目站',m:8,w:10,f:'約 ¥210（估）',y:210},'大阪城'),
  P('13:00','f','黑門市場午餐（示範）',{cu:'海鮮串燒',dish:'扇貝、和牛串',bud:'¥2,000／人',bk:'免訂位'},{v:'地下鐵',r:'往日本橋',s:'谷町四丁目站',e:'日本橋站',m:10,w:5,f:'約 ¥210（估）',y:210},'黑門市場'),
  P('15:30','b','心齋橋・道頓堀（示範）',{rec:'藥妝、服飾',tax:'請以店家公告為準',hr:'約 10:00–21:00'},walk('1.2 km',15),'心齋橋 道頓堀'),
- P('18:30','f','商業壽喜燒「善」難波心斎橋店？（待您確認店名）',{cu:'壽喜燒／涮涮鍋',dish:'黑毛和牛',bud:'待確認',bk:'強烈建議預約',note:'我找到「善 難波心斎橋店」（全席個室）。若不是您要的「禪」，請告訴我店名'},walk('0.8 km',10),'善 難波心斎橋店 すき焼き')]},
+ P('18:00','f','しゃぶ禦 梅田店（涮涮鍋／壽喜燒）',{cu:'涮涮鍋・壽喜燒（吃到飽方案）',dish:'黑毛和牛吃到飽',bud:'約 ¥5,000–9,000／人（參考其他分店，梅田店待確認）',bk:'建議預約｜電話 06-6743-4111',hr:'營業時間與 1/2 是否營業請確認',note:'大阪市北區堂島1-6-20 堂島アバンザ B1；官網 shabuzen.jp/umeda'},{v:'地下鐵御堂筋線＋步行',r:'心齊橋→梅田→堂島',s:'心齊橋站',e:'堂島アバンザ',m:15,w:10,f:'約 ¥240（估）',y:240},'しゃぶ禦 梅田店')]},
 {dt:'2027-01-03',c:'os',h:3,it:[
  P('09:30','n','退房，帶行李前往神戶',{note:'三宮站可用置物櫃寄放行李（費用依尺寸，待確認）'},{v:'地下鐵＋阪急神戶線',r:'本町→梅田→神戶三宮',s:'本町站',e:'神戶三宮站',m:50,w:5,f:'地鐵約 ¥250（估）＋阪急 ¥330＝約 ¥580／人',y:580},HOTELS[3].n),
  P('11:00','s','北野異人館（神戶一日遊）',{stay:'約 1.5 小時',must:1},walk('1.1 km',15),'神戶北野異人館'),
@@ -175,7 +175,7 @@ const DAYS=[ /* 【依您的安排＋建議時間；mv.f=票價、mv.y=可加總
 const DEF={todo:['確認護照效期（6 個月以上）','填寫 Visit Japan Web','準備網路（eSIM／網卡）','購買旅平險','兌換日幣','確認餐廳訂位','JR／交通票券確認','下載離線地圖'],
  pack:['護照','羽絨外套','發熱衣褲','防水雪靴','手套、帽子、圍巾','暖暖包','行動電源與充電線','常備藥品','護唇膏、乳液','折疊購物袋']};
 /* 租車與停車（12/26–12/28）【費用皆待確認，請依實際資訊填寫】 */
-const RENTAL={n:'北海道女婿租車',pick:'12/26 09:30（09:00 先到新千歲國內線 SUZUKI 櫃台）',ret:'12/28 17:30 前，新千歲機場',no:'待填寫',q:'新千歲機場 北海道女婿租車'};
+const RENTAL={n:'北海道女婿租車',pick:'12/26 09:30（09:00 先到新千歲國內線 SUZUKI 櫃台）',ret:'12/28 17:30 前，新千歲機場',no:'待填寫',paid:'¥33,000（≈NT$6,699）已付',q:'新千歲機場 北海道女婿租車'};
 const PARK=[
  {d:['12-26'],n:'北海道神宮 停車場',fee:'待確認',q:'北海道神宮 駐車場'},
  {d:['12-26'],n:'山嵐天上天下龍我独尊（藤野）停車場',fee:'待確認',q:'札幌市南区藤野3条2丁目1-52'},
@@ -193,6 +193,17 @@ const carCard=d=>{const k=d.dt.slice(5),L=PARK.filter(p=>p.d.includes(k));if(!['
 const MKT=[['🍷 熱紅酒','グリューワイン専門店「グリューザウバー」（1丁目）｜サン セバスティアン エッセン＆グリューヴァイン（2丁目）'],['🌭 香腸・熱食（可當晚餐）','ホットチョコレートとソーセージのお店（2丁目）｜プレッツェル キング（2丁目）｜ビストロ ブラザーズ、キッチン・ベル（2丁目）｜KNEIPE とぽす（1丁目）'],['🍺 啤酒','サッポロビール園（2丁目）｜タップ×タップ（1丁目）'],['🍗 炸雞','ファーマーズチキン札幌山鼻店（2丁目）｜北海道ウイングファーム（1丁目）'],['🍰 甜點・咖啡','ハンセンのアーモンド工房 since 1930（2丁目）｜クリスマスコーヒー＆スイーツスタンド（1丁目）｜札幌スイーツとコーヒーのお店（1丁目）'],['🎁 雜貨伴手禮','ドイツの錫と木工品 きこり｜スノードーム｜マトリョーシカ｜グラスギャラリー｜函館クリスマスファクトリー｜デンメアティーハウス（茶）｜オリジナルグッズショップ（1丁目）']];
 const mktCard=d=>d.dt!=='2026-12-25'?'':`<div class="card"><b>🎄 聖誕市集攤販整理${demo}</b><br><span class="mut">依官方 2026 攤販名單分類；官方未列菜單，料理說明為依店名推測。12/25 最後一天，所有攤位皆營業；11:00–21:00，最後點餐 20:45</span>${MKT.map(m=>`<p style="margin:8px 0 0"><b>${m[0]}</b><br>${m[1]}</p>`).join('')}<p class="mut">建議：先在 1 丁目看主樹、喝熱紅酒，再到 2 丁目吃香腸與椒鹽捲餅；市集多為小吃，想吃正餐可再去吃十勝豚丼。</p><a class="btn" href="${mp('札幌慕尼黑聖誕市集 大通公園2丁目')}" target="_blank" rel="noopener">市集地圖</a></div>`;
 const RES=[['12/26 19:15','旭川 大雪地ビール館（成吉思汗）','SE7572624'],['12/29（時間待補）','極み塩熟成 ジンギスカン ゆうひ すすきの店','SE8037287'],['12/31 20:00','北の大地 かに源 別邸','SE7581441']];
+const PAY=[ /* 【已提供】cur:TWD 或 JPY；r 為該筆匯率（0＝用網站匯率估算）*/
+ {n:'去程＋回程機票（2 人）',cur:'TWD',a:30639,ok:'已支付'},
+ {n:'國內線轉機機票（2 人）',cur:'TWD',a:6238,ok:'已支付'},
+ {n:'住宿：東橫INN 札幌（含早餐）',cur:'TWD',a:2505,ok:'12/18 渣打信用卡扣款'},
+ {n:'住宿：KOKO HOTEL 旭川站（含早餐）',cur:'TWD',a:4774,ok:'12/22 渣打信用卡扣款'},
+ {n:'住宿：ヴィアインプライム札幌大通（含早餐）',cur:'JPY',a:75760,r:0,ok:'12/29 兆豐信用卡扣款（台幣為估算）'},
+ {n:'住宿：BRACKETS HOTEL 大阪（不含早餐）',cur:'TWD',a:1959,ok:'已用台新信用卡付款'},
+ {n:'租車：北海道女婿租車',cur:'JPY',a:33000,r:0.203,ok:'已支付'},
+ {n:'手稻滑雪一日課 ×2 天：訂金 40%',cur:'JPY',a:61200,r:0.1998,ok:'已支付（總額 ¥153,000）'}];
+const SKI_BAL=91800,SKI_RATE=0.1998;
+const NEW2=['準備滑雪尾款現金 ¥91,800（現場付現）','確認 12/29 兆豐信用卡扣款 ¥75,760（ヴィアイン）','兌換足夠的日圓現金（滑雪尾款＋餐費）'];
 const NEWT=['確認國際駕照／台灣駕照＋日文譯本','預約富良野雪地摩托車（12/28）','確認北海道女婿租車訂單、雪胎與保險','確認各停車場費用與旭川飯店停車','確認企鵝散步、滝野雪胎公園、男山資料館營業時間','12/29–12/30 手稻滑雪課：確認集合時間與租借裝備'];
 const SOUV=[['札幌','白色戀人、Royce\' 生巧克力、Calbee 薯條三兄弟、北菓樓'],['小樽','LeTAO 起司蛋糕、北一硝子'],['旭川','旭川拉麵伴手禮、男山清酒'],['大阪','551 蓬萊、章魚燒仙貝、阿倍野 HARUKAS 點心']];
 const LB={stay:'⏱ 停留',cu:'🍜 料理',dish:'⭐ 招牌',bud:'💴 預算',bk:'📞 訂位',rec:'🛍 推薦',tax:'🧾 退稅',hr:'🕒 營業',note:'📝 備註'};
@@ -204,7 +215,7 @@ const mp=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponen
 let S={done:{},exp:{},rate:0.21,budget:0,todo:null,pack:null,info:{res:'',ins:''}};
 try{Object.assign(S,JSON.parse(localStorage.getItem('trip1')||'{}'))}catch(e){}
 S.todo=S.todo||DEF.todo.map(t=>({t,d:0}));S.pack=S.pack||DEF.pack.map(t=>({t,d:0}));
-const save=()=>{try{localStorage.setItem('trip1',JSON.stringify(S))}catch(e){}};if((S.v||0)<2){NEWT.forEach(t=>S.todo.push({t,d:0}));S.v=2;save()}
+const save=()=>{try{localStorage.setItem('trip1',JSON.stringify(S))}catch(e){}};if((S.v||0)<2){NEWT.forEach(t=>S.todo.push({t,d:0}));S.v=2;save()}if((S.v||0)<3){NEW2.forEach(t=>S.todo.push({t,d:0}));S.v=3;save()}
 let tab=0,day=0,ctab='todo';const API={};
 $('#ttl').textContent=TITLE;$('#sub').textContent=SUB;document.title=TITLE;
 const NAV=['📋|總覽','🗓️|每日行程','✅|行前清單','🏨|資訊速查'];
@@ -263,20 +274,29 @@ function r2(){const L=S[ctab],all=S.todo.concat(S.pack),dn=x=>x.filter(i=>i.d).l
 const acc=(t,b,o)=>`<details class="acc"${o?' open':''}><summary>${t}</summary><div class="body">${b}</div></details>`;
 const mapBtn=q=>`<a class="btn" href="${mp(q)}" target="_blank" rel="noopener">地圖</a>`;
 function parkHtml(){const D=[['12-26','12/26（六）'],['12-27','12/27（日）'],['12-28','12/28（一）']];
- return `<div class="card"><b>${RENTAL.n}</b><br>取車：${RENTAL.pick}<br>還車：${RENTAL.ret}<br>訂單編號：${RENTAL.no}<br>${mapBtn(RENTAL.q)}</div>`+
+ return `<div class="card"><b>${RENTAL.n}</b><br>取車：${RENTAL.pick}<br>還車：${RENTAL.ret}<br>訂單編號：${RENTAL.no}<br>費用：${RENTAL.paid}<br>${mapBtn(RENTAL.q)}</div>`+
  D.map(([k,l])=>`<div class="ph">🅿️ ${l}</div>`+PARK.filter(p=>p.d.includes(k)).map(p=>`<div class="li"><label>${esc(p.n)}<br><span class="mut">費用：${esc(p.fee)}</span></label>${mapBtn(p.q)}</div>`).join('')+(k=='12-26'?`<div class="ph">☕ 12/26 開車休息站</div>`+RESTS.map(r=>`<div class="li"><label>${r[0]}<br><span class="mut">${r[1]}</span></label>${mapBtn(r[2])}</div>`).join(''):'')).join('')}
 const mktBody=()=>`<p class="mut">依官方 2026 攤販名單分類；官方未列菜單，料理說明為依店名推測。12/25 最後一天，11:00–21:00，最後點餐 20:45；1 丁目為主樹與活動區，2 丁目為美食與雜貨。</p>`+MKT.map(m=>`<p style="margin:8px 0 0"><b>${m[0]}</b><br>${m[1]}</p>`).join('')+`<p class="mut">建議：先在 1 丁目看主樹拍照，再到 2 丁目吃熱食；全會場可刷卡與電子支付；最後一天人多，熱門品項可能售完。</p>`;
+const tel=n=>`<a href="tel:${n.replace(/[^0-9+]/g,'')}">${n}</a>`;
+function emgHtml(){return `<p><b>日本境內緊急電話（免費）</b><br>🚓 警察 ${tel('110')}｜🚒 火災、救護 ${tel('119')}｜🚢 海上事故 ${tel('118')}<br><span class="mut">打 119 會被問「火事ですか、救急ですか？」，答「救急です」；報案說「事件です」。請說 “Chinese／English, please”，並告知所在位置。</span></p>
+<p><b>🇹🇼 台北駐日經濟文化代表處 札幌分處</b><br>📍 札幌市中央區北4條西4丁目1番地 伊藤大樓 5 樓 ${mapBtn('台北駐日經濟文化代表處札幌分處')}<br>☎ 辦公室 ${tel('011-222-2930')}（週一至週五 09:00–12:00、13:00–18:00）<br>🚨 急難手機（日本境內）${tel('080-1460-2568')}<br>✉ spk@mofa.gov.tw</p>
+<p><b>🇹🇼 台北駐大阪經濟文化辦事處</b><br>🚨 急難手機（日本境內）${tel('090-8794-4568')}<br>☎ 辦公室 ${tel('06-6227-8623')}（上班時間）${mapBtn('台北駐大阪經濟文化辦事處')}</p>
+<p class="mut">兩處急難電話僅供國人遇緊急危難（被逮捕、重大犯罪受害、緊急就醫等）使用，一般護照事務請在上班時間打辦公室電話。年末年始通常休假，請出發前看官網公告。</p>
+<p><b>外交部緊急聯絡中心（24 小時）</b><br>從日本撥回台灣：${tel('+886-800-085-095')}（國際電話，需付費）<br>全球免付費：在日本先撥 001（或 0033），再撥 010-800-0885-0885<br><span class="mut">依外交部領事事務局公告，出發前建議存進手機。</span></p>
+<p><b>其他</b><br>訪日觀光客消費者熱線 ${tel('03-5449-0906')}（消費糾紛，可用中文）<br>Japan Visitor Hotline ${tel('050-3816-2787')}（24 小時多語，請出發前確認）<br>租車事故：先報警 110，再聯絡租車公司，不要自行離開現場。<br>護照遺失：向派出所取得遺失證明，再聯絡札幌／大阪辦事處。</p>
+<b>保險資料</b><textarea rows="3" placeholder="待填寫" onchange="S.info.ins=this.value;save()">${esc(S.info.ins)}</textarea><b>信用卡掛失電話（渣打／兆豐／台新）</b><textarea rows="3" placeholder="待填寫" onchange="S.info.card=this.value;save()">${esc(S.info.card||'')}</textarea>`}
 function r3(){let grand=0;for(const k in S.exp)grand+=S.exp[k].reduce((a,e)=>a+e.a,0);const nt=Math.round(grand*S.rate);
  const dayT=DAYS.map(d=>[d.dt,d.it.reduce((a,i)=>a+(i.mv&&i.mv.y||0),0)]).filter(x=>x[1]),tt=dayT.reduce((a,x)=>a+x[1],0);
  $('#p3').innerHTML=`<h2>📚 資訊速查</h2><p class="mut" style="margin:0">點標題可縮合／展開</p>`+
- acc('🏨 住宿速查'+demo,HOTELS.map(h=>`<div class="card"><b>${esc(h.n)}</b><br><span class="mut">${h.date}｜${h.pl}</span><br>📍 ${esc(h.addr)}<br>🚉 ${h.st}（${h.walk}）<br>🕒 入住 ${h.ci}／退房 ${h.co}<br>🔖 訂單編號：${h.no}<br>${mapBtn(h.n)}</div>`).join(''),1)+
+ acc('🏨 住宿速查'+demo,HOTELS.map(h=>`<div class="card"><b>${esc(h.n)}</b><br><span class="mut">${h.date}｜${h.pl}</span><br>📍 ${esc(h.addr)}<br>🚉 ${h.st}（${h.walk}）<br>🕒 入住 ${h.ci}／退房 ${h.co}<br>🔖 訂單編號：${h.no}<br>🍳 ${h.bf}｜💳 ${h.pay}<br>${mapBtn(h.n)}</div>`).join(''),1)+
  acc('🎄 聖誕市集整理'+demo,mktBody())+
  acc('🅿️ 停車場資訊（12/26–12/28）'+demo,parkHtml())+
  acc('🚆 大眾運輸費用'+demo,`<table class="tb">${TRANS.map(r=>`<tr><td><b>${r[0]}</b><br><span class="mut">${r[1]}</span></td><td>${r[2]}</td></tr>`).join('')}</table><p><b>每日預估（每人）</b><br>${dayT.map(x=>md(x[0])+'：¥'+x[1].toLocaleString()).join('<br>')}<br><b>合計約 ¥${tt.toLocaleString()}（≈NT$${Math.round(tt*S.rate).toLocaleString()}）</b></p><p class="mut">票價依 2026 年公開資料整理（JR 北海道為 2025/4 改定後）；標「估」或「待確認」者請出發前再查。</p>`)+
+ acc('💳 費用與付款'+demo,(()=>{const nt=p=>p.cur=='TWD'?p.a:Math.round(p.a*(p.r||S.rate));const T=PAY.reduce((a,p)=>a+nt(p),0);return `<table class="tb">${PAY.map(p=>`<tr><td><b>${p.n}</b><br><span class="mut">${p.ok}</span></td><td>${p.cur=='JPY'?'¥'+p.a.toLocaleString()+'<br>≈NT$'+nt(p).toLocaleString():'NT$'+p.a.toLocaleString()}</td></tr>`).join('')}</table><p><b>已付／已安排合計：約 NT$${T.toLocaleString()}</b></p><div class="card" style="background:#FFF1A8;border-color:#FFF1A8"><b>⚠️ 現場需付現金</b><br>滑雪尾款 60%：<b>¥${SKI_BAL.toLocaleString()}</b>（≈NT$${Math.round(SKI_BAL*SKI_RATE).toLocaleString()}），現場以現金支付，請提前備妥。</div><p class="mut">不含餐費、交通、門票與購物。日圓項目的台幣為估算，實際以信用卡帳單為準。</p>`})(),1)+
  acc('🌤 天氣概況',`${Object.values(BASE).map(b=>`${b.i} ${b.c}：約 ${b.lo}°～${b.hi}°C，降水機率約 ${b.p}%`).join('<br>')}<p class="mut">每日頁會嘗試載入預報（出發前約 16 天內），失敗則顯示氣候預設值。</p>`)+
  acc('🎁 伴手禮與退稅'+demo,`${SOUV.map(s=>`<b>${s[0]}</b>：${s[1]}`).join('<br>')}<p class="mut">🧾 日本退稅規定近期調整，請以店家與官方公告為準，並攜帶護照。</p>`)+
- acc('🆘 緊急電話與速查',`<b>緊急電話</b><br>🚓 警察 <a href="tel:110">110</a>｜🚒 消防、救護 <a href="tel:119">119</a>｜🚢 海上事故 <a href="tel:118">118</a><br><b>餐廳訂位</b><br>${RES.map(r=>`${r[0]}｜${r[1]}<br>🔖 <b>${r[2]}</b>`).join('<hr style="border:0;border-top:1px solid #eee">')}<br><br><b>其他訂位備註</b><textarea rows="3" placeholder="待填寫" onchange="S.info.res=this.value;save()">${esc(S.info.res)}</textarea><b>保險資料</b><textarea rows="3" placeholder="待填寫" onchange="S.info.ins=this.value;save()">${esc(S.info.ins)}</textarea>`)+
- acc('💰 花費總覽',`總支出：¥${grand.toLocaleString()}（≈NT$${nt.toLocaleString()}）<br>預算上限（NT$）<input type="number" value="${S.budget||''}" placeholder="可自行設定" onchange="S.budget=+this.value;save();r3()">${S.budget?`<p><b>剩餘：NT$${(S.budget-nt).toLocaleString()}</b></p>`:''}${DAYS.map(d=>{const t=(S.exp[d.dt]||[]).reduce((a,e)=>a+e.a,0);return t?`<div class="mut">${md(d.dt)}：¥${t.toLocaleString()}</div>`:''}).join('')}`)+back}
+ acc('🆘 日本緊急聯絡',emgHtml())+
+  acc('💰 花費總覽',`總支出：¥${grand.toLocaleString()}（≈NT$${nt.toLocaleString()}）<br>預算上限（NT$）<input type="number" value="${S.budget||''}" placeholder="可自行設定" onchange="S.budget=+this.value;save();r3()">${S.budget?`<p><b>剩餘：NT$${(S.budget-nt).toLocaleString()}</b></p>`:''}${DAYS.map(d=>{const t=(S.exp[d.dt]||[]).reduce((a,e)=>a+e.a,0);return t?`<div class="mut">${md(d.dt)}：¥${t.toLocaleString()}</div>`:''}).join('')}`)+back}
 /* ---- 天氣 API（失敗時自動使用預設值）---- */
 Object.keys(COORD).forEach(k=>{try{fetch(`https://api.open-meteo.com/v1/forecast?latitude=${COORD[k][0]}&longitude=${COORD[k][1]}&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FTokyo&forecast_days=16`).then(r=>r.json()).then(j=>{const d=j.daily;d.time.forEach((t,i)=>API[k+t]={hi:Math.round(d.temperature_2m_max[i]),lo:Math.round(d.temperature_2m_min[i]),p:d.precipitation_probability_max[i],c:d.weathercode[i]});if(tab==1)rDay()}).catch(()=>{})}catch(e){}});
 /* 預設開啟：旅程期間自動選到今天 */
